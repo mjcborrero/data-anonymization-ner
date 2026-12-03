@@ -1,0 +1,32 @@
+# Trained models and training checkpoints (about 1 GB; rebuilt by the notebook)
+models/
+
+# Anonymized outputs and any file that maps them back to the originals
+anonymized/
+*index*.json
+private/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Notebooks and editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# AI assistant session files and settings
+.claude/
+CLAUDE.md
+.claude.json
+
+# Secrets
+.env
+.env.*

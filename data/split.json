@@ -1,0 +1,38 @@
+{
+  "train": [
+    "2025-02_charla.md",
+    "2025-06_export.md",
+    "2025-05_export.md",
+    "Ficha_seguimiento_IT_E037.md",
+    "Parte_baja_2025-02-10.md",
+    "Nomina_E037_2025-09.md",
+    "Acta_reunion_reincorporacion_2025-09-15.md",
+    "E107_Coronil_Maestre_contrato_sustitucion.md",
+    "E023_Benavides_H1-2025.md",
+    "CV_Francisco_Javier_Ramirez_Cuevas.md",
+    "CV_Sophie_Lambert_Ortiz.md",
+    "Decision_lote1.md",
+    "Vernici_L2504-117_hilo.md",
+    "FV-2025-0318.md",
+    "NG-2025-089_Benitez_visita_Kestrel.md",
+    "Informe_gestion_2025-07.md"
+  ],
+  "dev": [
+    "2025-02_export.md",
+    "Carta_fin_complemento_IT.md",
+    "E092_Pinero_H1-2025.md",
+    "CV_Mohamed_El_Amrani_Bouzid.md",
+    "Audit_report_2025-02.md",
+    "2025-06-13_reunion_crisis_Dorlac.md"
+  ],
+  "test": [
+    "Ficha_seguimiento_IT_E082.md",
+    "Nomina_E082_2025-11.md",
+    "E099_Vera_conversion_indefinido.md",
+    "2025-10_export.md",
+    "2025-10-14_reunion_comite_direccion.md",
+    "NG-2025-131_Guerrero_NuevaYork.md",
+    "Quarterly_audit_calendar.md",
+    "2025-12-16_consejo.md"
+  ]
+}
